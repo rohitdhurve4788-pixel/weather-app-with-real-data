@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: monospace;
+    background-color: #f5f5f5;
+}
+
+.contianer {
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+    border-radius: 30px;
+    display: flex;
+    /* background-color: rgb(88, 94, 94); */
+}
+
+.left {
+    width: 70%;
+    height: 100%;
+    /* background-color: blueviolet; */
+}
+
+.nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 12px;
+}
+
+.userlocation {
+    width: 100%;
+    padding: 10px 20px 10px 20px;
+    outline: none;
+    border-radius: 20px;
+    border: 1px solid #d3d3d3;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.citys {
+    color: #0000009e;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.date {
+    color: #0000009e;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+form {
+    border-radius: 20px;
+    width: 35%;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    position: absolute;
+    right: 2%;
+    /* top:2%; */
+    color: #6f6f6f;
+    cursor: pointer;
+}
+
+.weather {
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.data1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10em;
+    opacity: 3;
+    color: #a3a3a3;
+    cursor: pointer;
+    font-weight: lighter;
+}
+
+.data2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #a3a3a3;
+    font-size: 23px;
+    font-weight: lighter;
+    cursor: pointer;
+}
+
+button {
+    outline: none;
+    border: none;
+    background-color: transparent;
+}
+
+select {
+    position: absolute;
+    right: 30px;
+    padding: 3px;
+    outline: none;
+    /* border: none; */
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.temp-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.infos {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.air {
+    color: #a3a3a3;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+.drop {
+    color: #a3a3a3;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+}
+
+.weeksinfo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.today {
+    width: 80px;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.weeks {
+    font-size: medium;
+}
+
+.weekstemp {
+    text-align: center;
+    color: #a4a0a0;
+    font-size: large;
+}
+
+.weeksweather {
+    font-size: medium;
+    color: #6f6f6f;
+    text-align: center;
+}
+
+.right {
+    width: 30%;
+    background: #EAEAEA;
+    padding: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    border-radius: 10px;
+}
+
+.morning {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.time {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.top-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.weather-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.current-weather {
+    text-align: center;
+}
+
+.hourly-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.card {
+    width: 80px;
+    height: 100px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hourly-temp {
+    padding: 2px;
+}
+
+.hourly-weather {
+    padding: 1px;
+
+}
+
+.current {
+    margin-top: 10px;
+}
+
+.minideg {
+    font-size: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .contianer{
+        display: flex;
+        flex-direction: column;
+        position: relative;
+
+    }
+    .nav {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+
+    }
+
+    .left {
+        width: 100%;
+        height: 100%;
+    }
+
+    .infoss {
+        padding-top: 15px;
+        display: flex;
+        gap: 10px;  
+        justify-content: space-between;
+    }
+    select {
+    position: absolute;
+    right: 40px;
+    top: 20%;
+    padding: 3px;
+    outline: none;
+    /* border: none; */
+    border-radius: 15px;
+    cursor: pointer;
+}
+    .citys {
+        font-size: 20px;
+    }
+
+    .date {
+        font-size: 20px;
+
+    }
+
+    form {
+        flex-direction: column;
+        width: 100%;
+        position: relative;
+    }
+    .icon {
+    position: absolute;
+    right: 5%;
+    top:30%;
+    color: #6f6f6f;
+    cursor: pointer;
+}
+
+    .userlocation {
+        width: 100%;
+    }
+
+  .current-weather{
+    display: none;
+}
+.weather-details{
+      display: none;
+    }
+    .feels{
+      display: none;
+    }
+    .current{
+      display: none;
+  }
+  .right{
+    width: 100%;
+    display: flex;
+    background-color: transparent;
+  }
+    .morning{
+                font-size: 17px;
+        position: absolute;
+        padding: 0px 4px;
+        top: 19%;
+        left: 5%;
+    }
+    .time{
+        position: absolute;
+        top: 17%;
+        left: 7%;
+        font-size: 15px;
+    }
+    .weather{
+        height: 75%;
+        text-align: center;
+        padding-top: 65px;
+        gap: 10px;
+    }
+    .infos{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+    .data1{
+        font-size: 5rem;
+    }
+    .temp-section{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+    .infos{
+    display:flex;
+    gap: 20px;
+}
+.weeksinfo{
+    height: 20%;
+}
+.forecast{
+    text-align: center !important;
+    padding: 20px;
+}
+.hourly-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.hourly-title{
+     padding-top: 11rem;
+}
+}
